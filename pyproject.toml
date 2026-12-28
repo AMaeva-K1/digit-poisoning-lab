@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "poisonlab"
+version = "1.0.0"
+description = "Reproducible data-poisoning attacks and defenses for handwritten-digit classification"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ange Maéva KOUOMO" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "scikit-learn>=1.3", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+poisonlab = "poisonlab.cli:main"
+
+[tool.setuptools]
+packages = ["poisonlab"]
